@@ -1,0 +1,79 @@
+.kharif-page {
+  padding: 30px 20px;
+  margin-top: 50px;
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("../../assets/Kharif/background.jpeg")
+      center/cover;
+  color: #fff;
+}
+
+.kharif-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.kharif-header h1 {
+  font-size: 2.4rem;
+}
+
+.kharif-info {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.kharif-info ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.kharif-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.crop-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.crop-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.crop-card h3 {
+  margin: 10px 0;
+}
+
+.kharif-features {
+  margin-top: 50px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.feature-box {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+}

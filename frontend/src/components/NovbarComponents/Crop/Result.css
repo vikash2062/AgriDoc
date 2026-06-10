@@ -1,0 +1,90 @@
+/* FULL PAGE BACKGROUND (1st DIV) */
+.result-wrapper {
+  min-height: 10vh;
+  width: 99vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  
+
+  /* MAIN PAGE GRADIENT */
+  background-color: #9AFFC7;
+}
+
+/* RESULT CARD (2nd DIV – BLENDS WITH BACKGROUND) */
+.result-card {
+  width: 100%;
+  max-width: 540px;
+  padding: 32px;
+  border-radius: 22px;
+
+  /* CARD COLOR MATCHING PAGE */
+  background: linear-gradient(
+    135deg,
+    rgba(55, 140, 95, 0.95),
+    rgba(75, 170, 120, 0.95)
+  );
+
+  backdrop-filter: blur(14px);
+  color: #ffffff;
+  text-align: center;
+
+  /* SOFT SHADOW FOR FLOATING EFFECT */
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* TITLE */
+.result-card h2 {
+  margin-bottom: 18px;
+  font-size: 1.4rem;
+}
+
+/* GREEN SUCCESS BOX */
+.result-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 16px;
+  margin: 20px 0;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    135deg,
+    #4ade80,
+    #22c55e
+  );
+
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* CHECK ICON */
+.check {
+  font-size: 1.6rem;
+}
+
+/* HIGHLIGHTED CROP NAME */
+.result-box strong {
+  color: #ecfeff;
+}
+
+/* NOTE TEXT */
+.note {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+  .result-card {
+    padding: 22px;
+  }
+
+  .result-box {
+    font-size: 1rem;
+  }
+}

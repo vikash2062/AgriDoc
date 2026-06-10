@@ -1,0 +1,144 @@
+/* GLOBAL RESET & BACKGROUND */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  /* Applying your specific farming gradient globally */
+  background: linear-gradient(
+    180deg,
+    #3fae7f 0%,
+    #6ee7b7 50%,
+    #9affc7 100%
+  );
+  background-attachment: fixed; /* Keeps gradient still while scrolling */
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* HEADER / MAIN CONTAINER */
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  padding: 20px;
+  
+  /* Adding a global light overlay to make content pop */
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* GLOBAL GLASS CARD CLASS */
+/* Apply this class to any div to make it transparent/glassy */
+.glass-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  margin: 20px;
+  transition: transform 0.3s ease;
+}
+
+/* LOGO ANIMATION (Plant-themed spin) */
+.App-logo {
+  height: 25vmin;
+  pointer-events: none;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    /* Slower, gentler rotation for a natural feel */
+    animation: App-logo-spin infinite 30s linear;
+  }
+}
+
+/* LINK STYLING */
+.App-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 2px solid #9cff57;
+  transition: 0.3s;
+}
+
+.App-link:hover {
+  color: #9cff57;
+}
+
+@keyframes App-logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* --- GLOBAL TYPOGRAPHY SETTINGS --- */
+
+:root {
+  /* Colors for text */
+  --text-glow: rgba(255, 255, 255, 0.3);
+  --accent-green: #9cff57;
+}
+
+/* Base Title Style for all pages */
+.page-title {
+  background: linear-gradient(180deg, #ffffff 0%, #d1fae5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: clamp(2.2rem, 8vw, 3.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
+}
+
+/* Subtle subtitle for all pages */
+.page-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-weight: 400;
+  max-width: 650px;
+  margin: 0 auto 2rem auto;
+  line-height: 1.6;
+}
+
+/* High-tech Badge (AI, Beta, Real-time labels) */
+.tech-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 6px 16px;
+  border-radius: 50px;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Section Headings (inside your glass cards) */
+.card-title {
+  color: var(--accent-green);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* App-logo modification: Swapping Spin for a "Growing/Glow" effect */
+@keyframes App-logo-pulse {
+  0% { transform: scale(1); filter: drop-shadow(0 0 5px var(--text-glow)); }
+  50% { transform: scale(1.05); filter: drop-shadow(0 0 20px var(--text-glow)); }
+  100% { transform: scale(1); filter: drop-shadow(0 0 5px var(--text-glow)); }
+}
+
+.App-logo-static {
+  animation: App-logo-pulse 4s infinite ease-in-out;
+}

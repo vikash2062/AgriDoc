@@ -1,0 +1,144 @@
+/* PAGE */
+.disease-page {
+  min-height: 100vh;
+  padding: 30px 20px;
+  margin-top: 50px;
+  
+  background: linear-gradient(
+    180deg,
+    #0b6122d5,
+    #6ee7b7,
+    #9affc7
+  );
+}
+
+/* HEADER */
+.disease-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 0 20px;
+}
+
+.disease-header h1 {
+  /* ✅ fallback color (for Firefox / older browsers) */
+  color: #ffffff;
+
+  /* ✅ gradient text */
+  background: linear-gradient(180deg, #ffffff 0%, #d1fae5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 10px;
+
+  /* ✅ better shadow (more stable) */
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+
+.disease-header p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  font-weight: 400;
+  max-width: 600px;
+  margin: 0 auto;
+  letter-spacing: 0.5px;
+}
+
+/* GRID */
+.disease-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.disease-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 25px;
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* UPLOAD */
+.upload-box {
+  margin: 20px 0;
+  border: 2px dashed #fff;
+  border-radius: 16px;
+  padding: 30px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+.upload-box:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.upload-icon {
+  font-size: 2.5rem;
+}
+
+.upload-title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.upload-sub {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+
+.preview-wrapper {
+  text-align: center;
+}
+
+.preview-img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.change-text {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* BUTTON */
+.detect-btn {
+  width: 90%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #9cff57;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* RESULT */
+.result-content p {
+  margin: 8px 0;
+}
+
+.empty-text {
+  opacity: 0.8;
+  text-align: center;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .disease-card {
+    padding: 18px;
+  }
+}

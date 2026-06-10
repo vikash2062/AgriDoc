@@ -1,0 +1,100 @@
+.zaid-page {
+  padding: 30px 20px;
+  margin-top: 50px;
+  min-height: 100vh;
+
+  /* ✅ Same style like Kharif (dark overlay + background image) */
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("../../assets/Kharif/background.jpeg") center/cover;
+
+  color: #fff;
+}
+
+/* HEADER */
+.zaid-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.zaid-header h1 {
+  font-size: 2.4rem; /* ✅ Same like Kharif */
+  font-weight: 800;
+}
+
+.zaid-header p {
+  font-size: 1rem; /* ✅ Fix (Your p was too big) */
+  opacity: 0.9;
+}
+
+/* SEASON INFO */
+.zaid-info {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.zaid-info ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+/* CROPS GRID */
+.zaid-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.zaid-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.zaid-card img {
+  width: 100%;
+  height: 180px; /* ✅ Same like Kharif */
+  object-fit: cover;
+}
+
+.zaid-card h3 {
+  margin: 10px 0;
+}
+
+/* FEATURES */
+.zaid-features {
+  margin-top: 50px;
+}
+
+.zaid-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* ✅ Same feature box style */
+.feature-box {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 480px) {
+  .zaid-header h1 {
+    font-size: 1.6rem;
+  }
+}

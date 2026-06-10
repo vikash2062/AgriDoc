@@ -1,0 +1,200 @@
+/* Container styling */
+.agri-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+  /* Glassmorphism Effect */
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 50px;
+}
+
+/* Change style when user scrolls */
+.agri-navbar.scrolled {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid rgba(46, 204, 113, 0.2);
+}
+
+.nav-wrapper {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Styling */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a3020;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo span {
+  background: linear-gradient(90deg, #27ae60, #2ecc71);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Menu Links */
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-item {
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #2c3e50;
+  position: relative;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+/* The Animated Underline */
+.nav-item::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #27ae60;
+  transition: width 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #27ae60;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+/* Active Link State */
+.nav-item.active {
+  color: #27ae60;
+  font-weight: 700;
+}
+
+/* Attractive Language Button */
+.lang-btn {
+  background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 15px rgba(39, 174, 96, 0.2);
+}
+
+.lang-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+}
+
+.lang-btn:active {
+  transform: translateY(0);
+}
+
+/* Mobile Toggle Icon */
+.menu-toggle {
+  font-size: 1.5rem;
+  color: #27ae60;
+  display: none; /* Hidden on desktop */
+}
+
+@media (max-width: 968px) {
+  .menu-toggle { display: block; }
+  .nav-menu {
+    /* Styles for your existing mobile drawer logic */
+  }
+}
+
+/* ... keep your existing desktop styles above ... */
+
+/* MENU LINKS - Desktop Base */
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* RESPONSIVE BREAKPOINT (Tablets & Mobile) */
+@media (max-width: 1024px) {
+  .menu-toggle {
+    display: block; /* Show hamburger */
+    z-index: 1001;
+    cursor: pointer;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%; /* Hidden by default */
+    height: 100vh;
+    width: 70%; /* Drawer width */
+    max-width: 300px;
+    background: rgba(255, 255, 255, 0.95); /* Solid glass for mobile readability */
+    backdrop-filter: blur(20px);
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+
+  /* When Menu is Open */
+  .nav-menu.open {
+    right: 0;
+  }
+
+  .nav-item {
+    font-size: 1.2rem; /* Larger touch targets for mobile */
+  }
+
+  /* Move the language button inside the menu on mobile if needed */
+  .nav-actions {
+    margin-top: 20px;
+  }
+}
+
+/* Extra Small Phones */
+@media (max-width: 480px) {
+  .nav-menu {
+    width: 100%; /* Full screen drawer on very small phones */
+    max-width: none;
+  }
+  
+  .nav-wrapper {
+    padding: 10px 20px;
+  }
+  
+  .nav-logo {
+    font-size: 1.2rem;
+  }
+}
